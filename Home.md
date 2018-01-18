@@ -1,6 +1,6 @@
 Hello, My name is Justin, the creator of Faitagram.
 
-Faitagram stands for : **FA**cebook, tw**IT**ter, inst**agram**.
+Faitagram stands for : **FA**cebook, tw**IT**ter, inst**AGRAM**.
 
 If you have any issues, do it in the Issue section.
 Any questions, contact me : public.email.jc@gmail.com
